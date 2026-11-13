@@ -116,6 +116,13 @@ body{
     display: block;
 }
 
+#cH{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
 
 
 .sub-title{
@@ -173,13 +180,37 @@ nav ul li a::after{
     }
 .header-text{
     padding: 20px;
-    margin-top:20%;
+    margin-top: 8vh;
     border-radius: 20px;
     width: max-content;
     background-color: var(--header-text-background);
     color: var(--header-text);
     box-shadow: 0px 10px 20px 9px var(--shadow-color);
 
+}
+
+.header-image-card{
+    width: fit-content;
+    max-width: 100%;
+    box-sizing: border-box;
+    padding: 10px;
+    margin-top: 8vh;
+    background-color: var(--header-text-background);
+    border-radius: 20px;
+    box-shadow: 0px 10px 20px 9px var(--shadow-color);
+}
+
+.header-image-card .ab-column-img{
+    width: fit-content;
+    max-width: 100%;
+}
+
+.header-image-card .ab-column-img img{
+    display: block;
+    width: clamp(160px, 28vw, 360px);
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px;
 }
 
 .header-text h1{
@@ -391,9 +422,50 @@ button.owl-next{
     display: flex;
     flex-direction: column;
     position:absolute;
-    height: fit-content;
-    width: fit-content;
-    background-color: #ffffff;
+    margin: 10px;
+    border-radius: 16px;
+    background-color: #ffffff50;
+    backdrop-filter: blur(10px);
+
+}
+
+.layer h2 {
+    text-align: center;
+    padding: 10px;
+}
+
+.layer p {
+    text-align: center;
+    padding: 10px;
+}
+
+.project-link {
+    align-self: center;
+    margin: 0 10px 12px;
+    padding: 8px 16px;
+    border: 1px solid var(--button-text);
+    border-radius: 20px;
+    background-color:#00000056;
+    color: #000000b9;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background-color 0.2s, color 0.2s, transform 0.2s;
+}
+
+.project-link:hover,
+.project-link:focus-visible {
+    background-color: var(--button-text);
+    color: var(--button-background);
+    transform: translateY(-2px);
+}
+
+.project-link:focus-visible {
+    outline: 2px solid var(--button-text);
+    outline-offset: 3px;
+}
+
+.owl-item.active .project-link {
+    display: flex;
 }
 
 
@@ -501,13 +573,25 @@ nav .fa-solid{
 
     #cH{
         display: flex;
+        flex-direction: column;
         justify-content: center;
+    }
+
+    .header-image-card{
+        margin-top: 20px;
+        display: flex;
+        background-color: transparent;
+        box-shadow: none;
+    }
+
+    .row-about .header-image-card{
+        margin: 0 auto 20px;
     }
 
     #header{
         justify-items: center;
         width: 100%;
-        height: 100vh;
+        height: 100%;
         background-repeat: no-repeat;
         background-position:right;
         background-clip: content-box;
@@ -518,7 +602,7 @@ nav .fa-solid{
 
 
     .header-text{
-        margin-top:70%;
+        margin-top:20%;
         margin-left: 0;
         width: 80%;
     }
@@ -649,8 +733,13 @@ nav .fa-solid{
     
     #cH{
         display: flex;
+        flex-direction: column;
         justify-content: center;
         
+    }
+
+    .header-image-card{
+        margin-top: 20px;
     }
     #header{
         background-size: contain;

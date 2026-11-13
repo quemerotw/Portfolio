@@ -14,24 +14,29 @@ function opentab(nombreMenu) {
     document.getElementById(nombreMenu).classList.add("activeC");
 }
 
+function positionHeaderImageCard() {
+    var imageCard = document.querySelector(".header-image-card");
+    var mobileLayout = window.matchMedia("(max-width: 600px)");
 
-let themes = [];
-let currentThemeIndex = 0;
+    function updatePosition() {
+        var target = document.querySelector(mobileLayout.matches ? ".row-about" : "#cH");
+        if (target && imageCard.parentElement !== target) {
+            if (mobileLayout.matches) {
+                target.prepend(imageCard);
+            } else {
+                target.appendChild(imageCard);
+            }
+        }
+    }
 
-const boton = document.getElementById("boton-style");
-boton.addEventListener("click", () => {
-
-  themes.forEach(theme => document.documentElement.classList.remove(theme));
-
-  currentThemeIndex = (currentThemeIndex + 1) % themes.length;
-
-  document.documentElement.classList.add(themes[currentThemeIndex]);
-});
-
+    updatePosition();
+    mobileLayout.addEventListener("change", updatePosition);
+}
 
 
 
 function loaded(){
+    positionHeaderImageCard();
     var boxes = [document.createElement('div'),document.createElement('div')];
     boxes.forEach(box => {
         box.className = 'box';
@@ -82,11 +87,11 @@ function loaded(){
 var sideMenu = document.getElementById("side-menu");
 
 function openMenu(){
+    console.log("open");
     sideMenu.style.right="0";
-    sideMenu.style.display="block";
 }
 
 function closeMenu() {
-    sideMenu.style.display="none";
+    console.log("close");
     sideMenu.style.right="-200px";
 }
