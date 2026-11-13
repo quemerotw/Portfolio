@@ -6,33 +6,303 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portfolio Agustin Coronel</title>
     <link href="style.css" rel="stylesheet" />
-    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <script src="https://kit.fontawesome.com/80df01cda2.js" crossorigin="anonymous"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Sawarabi+Mincho&display=swap" rel="stylesheet">
+
 </head>
-<body>
+<body onload="loaded()">
+
+    <!--------------header-------------->
+
     <div id="header">
-        <div class="container">
-            <nav>
-                <img src="img/logo.png" alt="logo" class="logo" />
-                <ul>
-                    <li><a href="#">Home</a></li>
-                    <li><a href="#">Sobre mi</a></li>
-                    <li><a href="#">Habilidades</a></li>
-                    <li><a href="https://github.com/quemerotw" target="_blank">Proyectos</a></li>
-                    <li><a href="#">Contacto</a></li>
-                </ul>
-            </nav>
+        <nav>
+            <img src="img/A.png" alt="logo" class="logo" />
+            <ul id="side-menu">
+                <li><a href="#about">Sobre mi</a></li>
+                <li><a href="#about">Habilidades</a></li>
+                <li><a href="https://github.com/quemerotw" target="_blank">Proyectos</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+                <i class="fa-solid fa-xmark" onclick="closeMenu()"></i>
+            </ul>
+            <i class="fa-solid fa-bars"onclick="openMenu()"></i>
+        </nav>
+        <div class="container" id="cH">
             <div class="header-text">
-                <p>Estudiante Lic. En Sistemas</p>
-                <h1>
+                <p id="tit">Estudiante Lic. En Sistemas</p>
+                <h1 id="hea">
                     Hola Soy <span id="nombre">Agustin</span><br />
-                    de <span class="cel">arg</span><span class="bla">e</span><span id="ama">n</span><span id="bla">t</span><span class="cel">ina</span>
+                    de <span class="argentina">Argentina</span><br />
+
                 </h1>
             </div>
-
-
+            <div class="header-image-card">
+                <div class="ab-column-img">
+                    <img src="img/background.png" alt="Agustin Coronel" />
+                    <div class="overlayImgAb"></div>
+                </div>
+            </div>
         </div>
     </div>
 
+    <!--------------about-------------->
+    <a name="about"></a>
+    <div id="about">
+        <div class="container">
+            <div class="row-about">
+                <div class="ab-column-txt">
+                    <h1 class="sub-title">
+                        Me presento
+                    </h1>
+                    <p>
+                        Soy un apasionado de la programación con 33 años,
+                        que comenzó su carrera en este campo motivado por su amor por los videojuegos.
+                        A medida que profundizaba en mis estudios, descubrí una gran afinidad por la gestión de sistemas
+                        y la capacidad de implementar soluciones informáticas que generan cambios positivos en la sociedad.
+                        Actualmente, soy estudiante de las carreras de Analista Programador Universitario y Licenciatura en Sistemas,
+                        con un enfoque en planificación, gestión y control de proyectos informáticos.
+
+                        Desde mis inicios en la programación, he mantenido una curiosidad constante por aprender y crecer en este campo en constante evolución. Prestar servicio tecnico de PCs no solo me llevó a explorar el desarrollo de software, sino que también me inspiró a buscar maneras de utilizar la tecnología para mejorar la vida de las personas. A medida que avanzo en mis estudios de Analista Programador Universitario y Licenciatura en Sistemas, me interesa cada vez más la intersección entre la tecnología y la sostenibilidad, buscando soluciones innovadoras que no solo optimicen procesos, sino que también contribuyan al bienestar de nuestra comunidad.
+                    </p>
+                </div>
+                <div class="menuha">
+                    <div class="titulos-menu"></div>
+                        <p class="menu-links activeL" onclick="opentab('hab')">Habilidades</p>
+                        <p class="menu-links" onclick="opentab('exp')">Experiencia</p>
+                        <p class="menu-links" onclick="opentab('edu')">Educacion</p>
+                    </div>
+                <div class="contenido-menu activeC" id="hab">
+                    <ul>
+                        <li><strong>Lenguajes:</strong> C, C++, C#, Java, JavaScript, SQL (PostgreSQL), Ada, Pascal</li>
+                        <li><strong>Frameworks & Web:</strong> .NET / ASP.NET, React, HTML5, CSS3, Bootstrap</li>
+                        <li><strong>Bases de Datos & Herramientas:</strong> PostgreSQL, Entity Framework Core, Git, DevOps/GitOps</li>
+                        <li><strong>Idiomas:</strong> Inglés (Nivel B2)</li>
+                    </ul>
+                </div>
+                
+                <div class="contenido-menu" id="exp">
+                    <ul>
+                        <li>
+                            <strong>2018 - Presente: Founder & Dev — Volando Va (Logística de última milla)</strong><br />
+                            <span>Fundación y desarrollo de soluciones logísticas para optimización de entregas mediante automatización de procesos.</span>
+                        </li>
+                        <li>
+                            <strong>2018 - Presente: Técnico de Hardware & Redes</strong><br />
+                            <span>Mantenimiento preventivo, diagnóstico y reparación de PC y configuraciones de red.</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="contenido-menu" id="edu">
+                    <ul>
+                        <li>
+                            <strong>Universidad Nacional de la Patagonia San Juan Bosco</strong><br />
+                            <span>Analista Programador Universitario / Licenciatura en Sistemas (Estudiante Avanzado - Sistemas Operativos Aprobado)</span>
+                        </li>
+                        <li>
+                            <strong>UNPSJB - Taller Extensión (2024)</strong><br />
+                            <span>Introducción a DevOps y GitOps (Res. DFI 941/2024)</span>
+                        </li>
+                        <li>
+                            <strong>Centro Nacional de Educación a Distancia (2017)</strong><br />
+                            <span>Instalación, Mantenimiento y Reparación de PC y Redes</span>
+                        </li>
+                    </ul>
+                </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!--------------about-------------->
+
+
+    <!---------------servicios------------------>
+
+    <section id="proyectosPersonales">
+        <div class="container">
+            <h1 class="sub-title">Mis Proyectos Personales</h1>
+            <div class="navCarrouselPersonal"></div>
+            <div class="proyPersonal-list owl-carousel custom-carousel owl-theme">
+                <div class="pu-column active">
+                    <video class="imgProy" height="100%" autoplay muted loop>
+                        <source src="img/backProy.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                    <div class="layer">
+                        <h2>Volando Va</h2>
+                        <p>Desarrollo de soluciones para logística de última milla y automatización de entregas.</p>
+                        <a class="project-link" href="https://github.com/quemerotw" target="_blank" rel="noopener noreferrer">ver proyecto</a>
+                    </div>
+                </div>
+                <div class="pu-column">
+                    <video class="imgProy" height="100%" autoplay muted loop>
+                        <source src="img/backProy.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                    <div class="layer">
+                        <h2>Portfolio personal</h2>
+                        <p>Sitio web personal desarrollado con HTML, CSS y JavaScript.</p>
+                        <a class="project-link" href="https://github.com/quemerotw" target="_blank" rel="noopener noreferrer">ver proyecto</a>
+                    </div>
+                </div>
+                <div class="pu-column">
+                    <video class="imgProy" height="100%" autoplay muted loop>
+                        <source src="img/backProy.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                    <div class="layer">
+                        <h2>Server Streaming de contenido audiovisual doméstico</h2>
+                        <p>Servidor para streaming doméstico de contenido audiovisual. Tecnologías: Python, CSS y HTML.</p>
+                        <a class="project-link" href="https://github.com/quemerotw" target="_blank" rel="noopener noreferrer">ver proyecto</a>
+                    </div>
+                </div>
+                <div class="pu-column">
+                    <video class="imgProy" height="100%" autoplay muted loop>
+                        <source src="img/backProy.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                    <div class="layer">
+                        <h2>BabyBook</h2>
+                        <p>Libro de fotos digital para familias. Tecnologías: .NET, React, Supabase con SQL y Entity Framework.</p>
+                        <a class="project-link" href="https://github.com/quemerotw" target="_blank" rel="noopener noreferrer">ver proyecto</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="proyectosUni">
+        <div class="container">
+            <h1 class="sub-title">Mis Proyectos Universitarios</h1>
+            <div class="navCarrousel"></div>
+            <div class="proyUni-list owl-carousel custom-carousel owl-theme">
+                <div class="pu-column active">
+                    <video class="imgProy" height="100%" autoplay muted loop>
+
+                        <source src="img/backProy.mp4" type="video/mp4">
+                
+                        Your browser does not support the video tag.
+                
+                    </video>
+                    <div class="layer">
+                        <h2>Sistema de gestion institucion educativa</h2>
+                        <p>Implementado en C y Postgresql</p>
+                        <a class="project-link" href="https://github.com/quemerotw" target="_blank" rel="noopener noreferrer">ver proyecto</a>
+                    </div>
+                    
+                </div>
+                <div class="pu-column">
+                    <video class="imgProy" height="100%" autoplay muted loop>
+
+                        <source src="img/backProy.mp4" type="video/mp4">
+                
+                        Your browser does not support the video tag.
+                
+                    </video>
+                    <div class="layer">
+                        <h2>Sistema de gestion institucion Deportiva</h2>
+                        <p>Implementado en C# y Postgresql</p>
+                        <a class="project-link" href="https://github.com/quemerotw" target="_blank" rel="noopener noreferrer">ver proyecto</a>
+                    </div>
+                </div>
+                <div class="pu-column" id="ardu">
+                    <video class="imgProy" height="100%" autoplay muted loop>
+
+                        <source src="img/backProy.mp4" type="video/mp4">
+                
+                        Your browser does not support the video tag.
+                
+                    </video>
+                    <div class="layer">
+                        <h2>Sistema de fotomulta con Arduino </h2>
+                        <p>Implementado en C para el modelo p33FJ256GP710</p>
+                        <a class="project-link" href="https://github.com/quemerotw" target="_blank" rel="noopener noreferrer">ver proyecto</a>
+                    </div>
+                </div>
+                <div class="pu-column" id="ardu">
+                    <video class="imgProy" height="100%" autoplay muted loop>
+
+                        <source src="img/backProy.mp4" type="video/mp4">
+                
+                        Your browser does not support the video tag.
+                
+                    </video>
+                    <div class="layer">
+                        <h2>Sistema de fotomulta con Arduino </h2>
+                        <p>Implementado en C para el modelo p33FJ256GP710</p>
+                        <a class="project-link" href="https://github.com/quemerotw" target="_blank" rel="noopener noreferrer">ver proyecto</a>
+                    </div>
+                </div>
+                <div class="pu-column" id="ardu">
+                    <video class="imgProy" height="100%" autoplay muted loop>
+
+                        <source src="img/backProy.mp4" type="video/mp4">
+                
+                        Your browser does not support the video tag.
+                
+                    </video>
+                    <div class="layer">
+                        <h2>Sistema de fotomulta con Arduino </h2>
+                        <p>Implementado en C para el modelo p33FJ256GP710</p>
+                        <a class="project-link" href="https://github.com/quemerotw" target="_blank" rel="noopener noreferrer">ver proyecto</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+    <script>
+        $(".proyPersonal-list").owlCarousel({
+            autoWidth: true,
+            loop: true,
+            freeDrag: false,
+            items: 7,
+            nav: true,
+            dots: false,
+            navContainer: ".navCarrouselPersonal",
+        });
+        $(".proyUni-list").owlCarousel({
+            autoWidth: true,
+            loop: true,
+            freeDrag: false,
+            items:7,
+            nav: true,
+            dots: false,
+            navContainer: ".navCarrousel",
+        });
+        $(document).ready(function () {
+            $(".custom-carousel .pu-column").click(function () {
+                $(".custom-carousel .pu-column").not($(this)).removeClass("active");
+                $(this).toggleClass("active");
+            });
+        });
+    </script>
+
+
+
+    <div id="contacto">
+        <div class="container-contacto">
+            <div class="con-rowleft">
+                <div class="subtitulo">
+                    <h1>Contacto</h1>
+                    <p>quemerotw4400@gmail.com</p>
+                    <p>+542804220856</p>
+                    <div class="redes">
+                        <a href="https://www.linkedin.com/in/agustin-coronel-ba783b282/" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+                        <a href="https://www.instagram.com/quem_3pinx/" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+                    </div>
+                    <a class="cv-button" href="img/CV_Agustin_Coronel_IT.pdf" download>Descargar cv</a>
+                </div>
+            </div>
+        </div>
+    </div>
+<footer>
+    made with love by me
+</footer>
     <script src="app.js"></script>
     <noscript></noscript>
 </body>
