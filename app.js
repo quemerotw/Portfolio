@@ -77,20 +77,16 @@ function loaded(){
         document.body.removeChild(boxes[0]);
         document.body.removeChild(boxes[1]);
     }, 7500);
-    
-
-    console.log("ex");
-
-    console.log("ex");
-
 }
 
 var sideMenu = document.getElementById("side-menu");
 
 function openMenu(){
     sideMenu.style.right="0";
+    sideMenu.style.display="block";
 }
 
 function closeMenu() {
+    sideMenu.style.display="none";
     sideMenu.style.right="-200px";
 }

@@ -19,13 +19,11 @@
     <div id="header">
         <nav>
             <img src="img/A.png" alt="logo" class="logo" />
-            <button type="button" id="boton-style">theme</button>
             <ul id="side-menu">
-                <li><a href="#">Home</a></li>
                 <li><a href="#about">Sobre mi</a></li>
-                <li><a href="#">Habilidades</a></li>
+                <li><a href="#about">Habilidades</a></li>
                 <li><a href="https://github.com/quemerotw" target="_blank">Proyectos</a></li>
-                <li><a href="#">Contacto</a></li>
+                <li><a href="#contacto">Contacto</a></li>
                 <i class="fa-solid fa-xmark" onclick="closeMenu()"></i>
             </ul>
             <i class="fa-solid fa-bars"onclick="openMenu()"></i>
@@ -72,29 +70,44 @@
                         <p class="menu-links" onclick="opentab('exp')">Experiencia</p>
                         <p class="menu-links" onclick="opentab('edu')">Educacion</p>
                     </div>
-                    <div class="contenido-menu activeC" id="hab">
-                        <ul>
-                            <li>Lenguajes<br /><span>C - C++ - C# - JAVA - ADA - PASCAL</span></li>
-                            <li>Frameworks<br /><span>.NET</span></li>
-                            <li>Bases de datos<br /><span>Diseño e implemenacion de BD relacionales en postgresql y entity framework</span></li>
-                        </ul>
-                    </div>
-                    <div class="contenido-menu" id="exp">
-                        <ul>
-                            <li>2018 - Presente<br /><span>Mantenimiento y reparacion de PC</span></li>
-
-                        </ul>
-                    </div>
-                    <div class="contenido-menu" id="edu">
-                        <ul>
-                            <li>Universidad San Juan Bosco<br /><span>Analista Programador Universitario - 2019 - presente</span></li>
-                            <li>Universidad San Juan Bosco<br /><span> Licenciatura en Sistemas - 2019 - presente</span></li>
-                            <li>
-                                Centro Nacional de Educación a Distancia
-                                <br /><span>Curso Instalacion Mantenimiento y reparacion de pc y redes - 2017</span>
-                            </li>
-                        </ul>
-                    </div>
+                <div class="contenido-menu activeC" id="hab">
+                    <ul>
+                        <li><strong>Lenguajes:</strong> C, C++, C#, Java, JavaScript, SQL (PostgreSQL), Ada, Pascal</li>
+                        <li><strong>Frameworks & Web:</strong> .NET / ASP.NET, React, HTML5, CSS3, Bootstrap</li>
+                        <li><strong>Bases de Datos & Herramientas:</strong> PostgreSQL, Entity Framework Core, Git, DevOps/GitOps</li>
+                        <li><strong>Idiomas:</strong> Inglés (Nivel B2)</li>
+                    </ul>
+                </div>
+                
+                <div class="contenido-menu" id="exp">
+                    <ul>
+                        <li>
+                            <strong>2018 - Presente: Founder & Dev — Volando Va (Logística de última milla)</strong><br />
+                            <span>Fundación y desarrollo de soluciones logísticas para optimización de entregas mediante automatización de procesos.</span>
+                        </li>
+                        <li>
+                            <strong>2018 - Presente: Técnico de Hardware & Redes</strong><br />
+                            <span>Mantenimiento preventivo, diagnóstico y reparación de PC y configuraciones de red.</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="contenido-menu" id="edu">
+                    <ul>
+                        <li>
+                            <strong>Universidad Nacional de la Patagonia San Juan Bosco</strong><br />
+                            <span>Analista Programador Universitario / Licenciatura en Sistemas (Estudiante Avanzado - Sistemas Operativos Aprobado)</span>
+                        </li>
+                        <li>
+                            <strong>UNPSJB - Taller Extensión (2024)</strong><br />
+                            <span>Introducción a DevOps y GitOps (Res. DFI 941/2024)</span>
+                        </li>
+                        <li>
+                            <strong>Centro Nacional de Educación a Distancia (2017)</strong><br />
+                            <span>Instalación, Mantenimiento y Reparación de PC y Redes</span>
+                        </li>
+                    </ul>
+                </div>
                 </div>
             </div>
         </div>
@@ -105,6 +118,54 @@
 
     <!---------------servicios------------------>
 
+    <section id="proyectosPersonales">
+        <div class="container">
+            <h1 class="sub-title">Mis Proyectos Personales</h1>
+            <div class="navCarrouselPersonal"></div>
+            <div class="proyPersonal-list owl-carousel custom-carousel owl-theme">
+                <div class="pu-column active">
+                    <video class="imgProy" height="100%" autoplay muted loop>
+                        <source src="img/backProy.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                    <div class="layer">
+                        <h2>Volando Va</h2>
+                        <p>Desarrollo de soluciones para logística de última milla y automatización de entregas.</p>
+                    </div>
+                </div>
+                <div class="pu-column">
+                    <video class="imgProy" height="100%" autoplay muted loop>
+                        <source src="img/backProy.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                    <div class="layer">
+                        <h2>Portfolio personal</h2>
+                        <p>Sitio web personal desarrollado con HTML, CSS y JavaScript.</p>
+                    </div>
+                </div>
+                <div class="pu-column">
+                    <video class="imgProy" height="100%" autoplay muted loop>
+                        <source src="img/backProy.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                    <div class="layer">
+                        <h2>Server Streaming de contenido audiovisual doméstico</h2>
+                        <p>Servidor para streaming doméstico de contenido audiovisual. Tecnologías: Python, CSS y HTML.</p>
+                    </div>
+                </div>
+                <div class="pu-column">
+                    <video class="imgProy" height="100%" autoplay muted loop>
+                        <source src="img/backProy.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                    <div class="layer">
+                        <h2>BabyBook</h2>
+                        <p>Libro de fotos digital para el hijo de una familia. Tecnologías: .NET, React, Supabase con SQL y Entity Framework.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
     <section id="proyectosUni">
         <div class="container">
@@ -184,11 +245,21 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
     <script>
-        $(".custom-carousel").owlCarousel({
+        $(".proyPersonal-list").owlCarousel({
+            autoWidth: true,
+            loop: true,
+            freeDrag: false,
+            items: 7,
+            nav: true,
+            dots: false,
+            navContainer: ".navCarrouselPersonal",
+        });
+        $(".proyUni-list").owlCarousel({
             autoWidth: true,
             loop: true,
             freeDrag: false,
             items:7,
+            nav: true,
             dots: false,
             navContainer: ".navCarrousel",
         });
@@ -203,32 +274,23 @@
 
 
     <div id="contacto">
-        <div class="container">
+        <div class="container-contacto">
             <div class="con-rowleft">
                 <div class="subtitulo">
                     <h1>Contacto</h1>
                     <p>quemerotw4400@gmail.com</p>
                     <p>+542804220856</p>
                     <div class="redes">
-                        <a href=""><i class="fa-brands fa-facebook"></i></a>
-                        <a href=""><i class="fa-brands fa-linkedin"></i></a>
-                        <a href=""><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://www.linkedin.com/in/agustin-coronel-ba783b282/" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+                        <a href="https://www.instagram.com/quem_3pinx/" target="_blank"><i class="fa-brands fa-instagram"></i></a>
                     </div>
-                    <a href="img/logo.png" download>descargar cv</a>
+                    <a class="cv-button" href="img/CV_Agustin_Coronel_IT.pdf" download>Descargar cv</a>
                 </div>
-            </div>
-            <div class="con-rowrigth">
-                <form action="">
-                    <input type="text" name="Nombre" id="" placeholder="Nombre" required>
-                    <input type="text" name="Email" id="" placeholder="Ejemplo@ej.com" required>
-                    <textarea name="mensaje" id="" rows="6" placeholder="mensaje"></textarea>
-                    <button type="submit">Enviar</button>
-                </form>
             </div>
         </div>
     </div>
 <footer>
-    made with love
+    made with love by me
 </footer>
     <script src="app.js"></script>
     <noscript></noscript>

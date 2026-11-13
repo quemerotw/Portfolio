@@ -146,14 +146,14 @@ nav ul li{
 nav ul li a{
     color: var(--nav-fon-color);
     text-decoration: none;
-    font-size:18px;
+    font-size:clamp(16px, 2vw, 25px);
     position:relative;
     transition:0.7s;
 }
 
 
 nav ul li a:hover{
-    font-size:25px;
+    font-size:30px;
 }
 
 nav ul li a::after{
@@ -312,10 +312,11 @@ nav ul li a::after{
 
 
 
+#proyectosPersonales,
 #proyectosUni {
     padding: 30px 0;
     border-radius: 18px;
-    margin: 20vw 40px;
+    margin: 10vw 40px;
     background-color: var(--header-text-background);
     box-shadow: 0px 10px 20px 9px var(--shadow-color);
     overflow: hidden;
@@ -326,7 +327,8 @@ button.owl-prev{
     color: white
 }
 
-.navCarrousel{
+.navCarrousel,
+.navCarrouselPersonal{
     display: flex;
     justify-content: space-between;
 }
@@ -397,18 +399,27 @@ button.owl-next{
 
 footer{
     padding-top: 20px;
+    padding-bottom: 20px;
     text-align: center;
-    font-size: 10px;
+    font-size: clamp(12px, 2vw, 20px);
+    
 }
 
 
 /*-----------------contac---------------*/
 
 .con-rowleft{
-    flex-basis: 35%;
+    padding-left: 4vw;
+    align-items: center;
+    flex-basis: 50%;
+}
+
+.con-rowleft h1{
+    margin-top: 20px;
 }
 
 .con-rowleft p{
+    font-size: 20px;
     margin-top: 20px;
 }
 
@@ -431,6 +442,31 @@ footer{
     font-size: 30px;
     color:white;
 }
+
+.cv-button{
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 18px;
+    border: 1px solid var(--button-background);
+    border-radius: 20px;
+    background-color: var(--button-background);
+    color: var(--button-text);
+    font-weight: 600;
+    text-decoration: none;
+    transition: background-color 0.2s, color 0.2s, transform 0.2s;
+}
+
+.cv-button:hover{
+    background-color: var(--button-text);
+    color: var(--button-background);
+    transform: translateY(-2px);
+}
+
+.cv-button:focus-visible{
+    outline: 2px solid var(--button-background);
+    outline-offset: 4px;
+}
+
 .con-rowrigth form{
     width: 100%;
 }
@@ -573,6 +609,7 @@ nav .fa-solid{
         width: 60vw;
     }
     
+    #proyectosPersonales,
     #proyectosUni{
         margin: 20px;
     }
