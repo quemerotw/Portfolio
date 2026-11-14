@@ -100,7 +100,7 @@ body{
 
 #header{
     width: auto;
-    height: 100vh;
+    height: fit-content;
     background-image: url(img/backgwid.png);
     background-repeat: no-repeat;
     background-position: center;
@@ -131,6 +131,7 @@ body{
 
 nav{
     display: flex;
+    width: 100%;
     align-items: center;
     flex-wrap:nowrap;
     justify-content:space-around;
@@ -229,7 +230,14 @@ nav ul li a::after{
 
 
 #about {
-    padding: 20px
+    padding: 20px;
+}
+
+#about p{
+    text-align: justify;
+    font-size: 16px;
+    display: flex;
+    flex-grow: 1;
 }
 
 
@@ -271,8 +279,8 @@ nav ul li a::after{
 }
 
 .ab-column-txt{
+    padding-bottom: 1rem;
    color: var(--ab-column-text);
-    flex-basis: 80%;
     width: fit-content;
     
 }
@@ -563,6 +571,10 @@ nav .fa-solid{
 
 @media (max-width: 600px){
     
+    .overlayImgAb{
+        display: none;
+    }
+
     .sub-title{
         font-size: 40px;
     }
@@ -575,6 +587,7 @@ nav .fa-solid{
         display: flex;
         flex-direction: column;
         justify-content: center;
+        
     }
 
     .header-image-card{
@@ -623,15 +636,16 @@ nav .fa-solid{
     }
     
     nav ul{
+        padding-right: 10px;
         background: var(--nav-background);
         position: fixed;
         top: 0;
-        right: -200px;
-        width: 40%;
+        right: -100vw;
+        width: fit-content;
         height: 100vh;
         padding-top: 50px;
         z-index: 2;
-        transition: right 0.2s;
+        transition: right 0.5s;
     }
     nav ul li{
         display: block;
@@ -695,13 +709,7 @@ nav .fa-solid{
     
     #proyectosPersonales,
     #proyectosUni{
-        margin: 20px;
-    }
-
-    form input, form textarea{
-        padding-left: 10px;
-        padding-right:0 ;
-        width: 96%;
+        margin: 2rem;
     }
 
 
@@ -752,9 +760,6 @@ nav .fa-solid{
         margin-top: calc(40vh * 1.2);
         padding: 0;
     }
-    .ab-column-img{
-        flex-basis: 30%;
-    }
     
     .row-about{
         display: flex;
@@ -769,12 +774,11 @@ nav .fa-solid{
     }
     
     .ab-column-txt{
-        flex-basis: 65%;
         color: var(--ab-column-text);
         width: fit-content;
     }
     .ab-column-txt p{
-        height: 80vh;
+        height: fit-content;
         overflow: scroll;
     }
 
