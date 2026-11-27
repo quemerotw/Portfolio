@@ -1,0 +1,19 @@
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Configuración local del editor
+.vscode/
+.vs/
+.idea/
+*.code-workspace
+
+# Archivos temporales y logs
+*.log
+*.tmp
+*.swp
+*~
+
+# Dependencias y cachés
+node_modules/
+.cache/
